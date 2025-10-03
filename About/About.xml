@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>ProjectZomboid LevelUp Sound</name>
+  <author>Sk</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <packageId>sk.pzlvlsound</packageId>
+  <description>Plays Project Zomboid's level up sound on skill level up.</description>
+  <modVersion>1.0.0</modVersion>
+  <url>https://github.com/AhHanie/ProjectZomboid-LevelUp-Sound</url>
+</ModMetaData>
